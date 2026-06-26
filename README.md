@@ -8,9 +8,9 @@ A simple and responsive **Pagination** project built using **React**, **Vite**, 
 
 Add your project screenshot inside the **public** folder.
 
-```md
+
 ![Pagination Screenshot](public/output.png)
-```
+
 
 ---
 
